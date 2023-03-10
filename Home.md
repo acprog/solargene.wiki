@@ -1,1 +1,1 @@
-Welcome to the solargene wiki!
+Welcome to the Solargene wiki!
