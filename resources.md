@@ -1,5 +1,3 @@
-# Resources
-
 ## Resource Table
 | Resource  | Group | Basic desc |
 | :------------- | :------------- | :------------- |
@@ -17,5 +15,16 @@
 | [Refractory](resources\refractory)  | minerals  | refractory (molybdenum, vanadium, niobium) |
 | [Rareearth](resources\rareearth)  | minerals  | rare earth metals (rhodium...)|
 | [Noble metals](resources\noble)  | minerals  | precious metals (gold, silver, platinum) |
-| [transuranium](resources\transuranium)  | minerals  | transuranium (uranium and beyond...) |
+| [Transuranium](resources\transuranium)  | minerals  | transuranium (uranium and beyond...) |
+| [Steel](resources\steel)  | products | steel |
+| [Polymer](resources\polymer)  | products | polymer |
+| [Optics](resources\optics)  | products | Optics |
+| [Electronics](resources\electronics)  | products | Electronics |
+| [Decoration plants](resources\decor_plants)  | products | plants |
+| [Biowaste](resources\biowaste)  | products | biological waste |
+| [Liquid fuel](resources\liquid_fuel)  | products | liquid fuel O2+2H2 |
+| [Nuclear fuel](resources\nuclear_fuel)  | products | Nuclear fuel for reactors |
+
+
+
 
