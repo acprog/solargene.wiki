@@ -1,1 +1,1 @@
-(Resources|resources) 
+[Build](Build) [Colony](colony) [Characters](characters) [Resources](resources) [Tecnnology](tecnnology) [Locations](locations)
