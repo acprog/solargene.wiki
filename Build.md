@@ -1,10 +1,27 @@
 
 # Elements for building colonys
-## Rooms : 
-(On construction)
-
 ## Blocks : 
 (On construction)
+
+## Rooms : 
+* [Apartment](apartment)
+* [Astromine](astromine)
+* [Biotechnic](biotechnic)
+* [Cuisine rooms](cuisine_rooms)
+* [Farm](farm)
+* [Gateway](gateway)
+* [Hallway](hallway)
+* [Hitech](hitech)
+* [Hospital](hospital)
+* [Laboratory](laboratory)
+* [Large apartment](largeapart)
+* [Ppower plant](powerplant)
+* [Robotics](robotics)
+* [Servers](servers)
+* [Storage](storage)
+* [Teleport](teleport)
+* [Workshop](workshop)
+
 
 ## Outdoor facilitys :
 | Facility  | Group | Info |
