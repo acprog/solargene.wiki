@@ -1,4 +1,4 @@
-| Hydrogen |  |
+| Name | Hydrogen  |
 | :------------- | :------------- |
 | Class | [Resource](resource) |
 | Density | 70.99 |
