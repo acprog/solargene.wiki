@@ -5,11 +5,11 @@ Welcome to the Solargene wiki!
 * * UI Help
 * # Mechanics
 * * ## [Build](Build)
-* * ## [Colony](Colony)
-* * ## [Characters](Characters)
-* * ## [Resources](Resources)
-* * ## [Tecnnology](Tecnnology)
-* * ## [The Solar System](Locations)
+* * ## [Colony](colony)
+* * ## [Characters](characters)
+* * ## [Resources](resources)
+* * ## [Tecnnology](tecnnology)
+* * ## [The Solar System](location)
 * # Development
 * * Roadmap
 * * Versions
