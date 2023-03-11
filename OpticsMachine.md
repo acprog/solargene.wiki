@@ -7,15 +7,15 @@
 
 | **Build Cost** |  |
 | :------------- | -------------: |
-| steel | 200  |  
+| steel | 200  
 | electronics | 4 
 | non_ferrous  | 50
 | refractory | 50
 
-| Production | |
+| **Production **| /h |
 | :------------- | -------------: |
-| optics | 10/h |
-| Consumes |  
+| optics | 10 
+| **Consumes **|  
 | regolith | -50
 | non_ferrous | -5
 | rareearth | -3
