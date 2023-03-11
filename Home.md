@@ -9,7 +9,7 @@ Welcome to the Solargene wiki!
 * * ## [Characters](Characters)
 * * ## [Resources](Resources)
 * * ## [Tecnnology](Tecnnology)
-* * ## [Solar System](Solar System)
+* * ## [The Solar System](Locations)
 * # Development
 * * Roadmap
 * * Versions
