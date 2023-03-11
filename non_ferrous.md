@@ -12,7 +12,7 @@ mines
 Building Blocks
 
 ### Production:
-* Making [Opctics](resources/optics), [Electronics](resources/electronics), [HeatResistant Mats](resources/heat_resistant).
+* Making [Opctics](optics), [Electronics](electronics), [HeatResistant Mats](heat_resistant).
 
 
 
