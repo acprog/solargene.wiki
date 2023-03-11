@@ -1,0 +1,23 @@
+| Name | Optics casting machine |
+| :------------- | :------------- |
+| Class | [Machine](machine) |
+| Room | [Workshop](workshop) |
+| Energy Use | 10 
+| Workers | 1
+
+| **Build Cost** |  |
+| :------------- | -------------: |
+| steel | 200  |  
+| electronics | 4 
+| non_ferrous  | 50
+| refractory | 50
+
+| Production | |
+| :------------- | -------------: |
+| optics | 10/h |
+| Consumes |  
+| regolith | -50
+| non_ferrous | -5
+| rareearth | -3
+| oxygen | -0.8
+
