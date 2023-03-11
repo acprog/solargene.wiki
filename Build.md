@@ -2,9 +2,11 @@
 # Elements for building colonys
 ## Rooms : 
 (On construction)
+
 ## Blocks : 
 (On construction)
-Outdoor facilitys :
+
+## Outdoor facilitys :
 | Facility  | Group | Info |
 | :------------- | :------------- | :------------- |
 | [Solar Panel](Outdoor\OutdoorSolarPanel) | Energy generators | energy production: 200  |
