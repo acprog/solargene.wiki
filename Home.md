@@ -5,7 +5,7 @@ Welcome to the Solargene wiki!
 * * UI Help
 * # Mechanics
 * * ## [Build](Build)
-* * ## Colony
+* * ## [Colony](Colony)
 * * ## [Characters](Characters)
 * * ## [Resources](Resources)
 * * ## [Tecnnology](Tecnnology)
