@@ -1,10 +1,10 @@
-#Description
+# Description
 The battery accumulates electricity in the colony and gives it back when consumption exceeds its production, for example, at night.
 
-#Properties
+# Properties
 ## Energy capacity: 150000000
 
-#Building materials
+# Building materials
 | Resource  | Quantity | 
 | :------------- | -------------: |
 | [Steel](resources\steel) | 50 |
@@ -13,5 +13,5 @@ The battery accumulates electricity in the colony and gives it back when consump
 | [Polymer](resources\polymer) | 20 |
 | [Rareearth](resources\rareearth) | 100 |
 
-#Technology neeeded
+# Technology neeeded
 starting technologies.
