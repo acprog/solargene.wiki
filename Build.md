@@ -26,10 +26,10 @@
 ## Outdoor facilitys :
 | Facility  | Group | Info |
 | :------------- | :------------- | :------------- |
-| [Solar Panel](Outdoor\OutdoorSolarPanel) | Energy generators | energy production: 200  |
-| [WindTurbine](Outdoor\WindTurbine) | Energy generators | energy production: 20  |
-| [PowerBank](Outdoor\PowerBank) | Battery | energy capacity: 150M  |
-| [PowerBank2](Outdoor\PowerBank2) | Battery | energy capacity: 3000000000  |
+| [Solar Panel](SolarPanel) | Energy generators | energy production: 200  |
+| [WindTurbine](WindTurbine) | Energy generators | energy production: 20  |
+| [PowerBank](PowerBank) | Battery | energy capacity: 150M  |
+| [PowerBank2](PowerBank2) | Battery | energy capacity: 3000000000  |
 
 (On construction)
 
