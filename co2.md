@@ -1,6 +1,6 @@
 | Name | Carbon dioxide (CO2) |
 | :------------- | :------------- |
-| Class | [Resource](resource) |
+| Class | [Resource](resources) |
 | Density | 771|
 | Basic Weight | 1 |
 | Basic price | 0.19 |
