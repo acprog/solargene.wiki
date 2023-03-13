@@ -17,7 +17,7 @@
 | [Noble metals](noble)  | minerals  | precious metals (gold, silver, platinum) |
 | [Transuranium](transuranium)  | minerals  | transuranium (uranium and beyond...) |
 
-## Workshop Resources
+## Products Resources
 | Resource  | Group | Basic desc |
 | :------------- | :------------- | :------------- |
 | [Steel](steel)  | products | steel |
