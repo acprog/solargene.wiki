@@ -1,9 +1,10 @@
-"| Name | Electrolysis Machine |
+| Name | Electrolysis Machine |
 | :------------- | :------------- |
 | Class | [structure](structure) / [production](production) |
 | Room | [Workshop](workshop) |
 | Energy Use | 80 
 | Workers | 1
+
 | **Build Cost** |  |
 | :------------- | -------------: |
 | [Steel](steel) | 50  
