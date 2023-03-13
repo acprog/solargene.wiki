@@ -1,6 +1,6 @@
 | Name | Refractory Materials |
 | :------------- | :------------- |
-| Class | [Resource](resource) |
+| Class | [Resource](resources) |
 | Density | 9100 |
 | Basic Weight | 1 |
 | Basic price | 22 |
