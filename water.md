@@ -4,7 +4,7 @@
 | Density | 1000 |
 | Basic Weight | 1 |
 | Basic price: | 0.15 |
-| Produced on | mines |
+| Produced on | |
 | | [Workshop](workshop) : [Ice melter](waterMachine1) from [Ice](ice)
 | Uses | plants, food, etc..
 | | Production:  | 
