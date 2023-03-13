@@ -11,5 +11,6 @@
 | | [Workshop](workshop) : [Small electric arc furnace](SteelMachine1) => [Steel](Steel) | 
 | | [Workshop](workshop) : [Medium electric arc furnace](SteelMachine2)  => [Steel](Steel) | 
 | | [Workshop](workshop) : [Large electric arc furnace](SteelMachine3)  => [Steel](Steel) | 
-| | uranium enrichers
-| | polymer production
+| | [Workshop](workshop) : uranium enrichers
+| | [Workshop](workshop) : polymer production
+| | [Hitech room](hitech) : making [Composite nanomaterials](composite) and [Nanosensors](nanosensors)
