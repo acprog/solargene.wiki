@@ -9,4 +9,4 @@
 | Uses | 
 | | Construction: many | 
 | | [Workshop](workshop) :  [Optics](optics) ,  [Electronics](electronics)
-| | [Hitech room](hitech) :  [Heat resistant mats](heat_resistant), [superconductors])superconductors)
+| | [Hitech room](hitech) :  [Heat resistant mats](heat_resistant), [superconductors](superconductors)
