@@ -8,7 +8,7 @@ Welcome to the Solargene wiki!
 ## [Colony](colony)
 ## [Characters](characters)
 ## [Resources](resources)
-## [Tecnnology](tecnnology)
+## [Research](researches)
 ## [The Solar System](locations)
 # Development
 * Roadmap
