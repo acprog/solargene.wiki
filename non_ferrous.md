@@ -1,6 +1,6 @@
 | Name | Non-ferrous metals |
 | :------------- | :------------- |
-| Class | [Resource](resource) |
+| Class | [Resource](resources) |
 | Density | 2698 |
 | Basic Weight | 1 |
 | Basic price: | 11 |
