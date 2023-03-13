@@ -6,7 +6,7 @@
 | Basic price | 0.19 |
 | Storage | Liquid
 | Produced on | mines |
-| | Breath of colonists 
+| | Breath of colonists (Oxygen => CO2)
 | | [Workshop](workshop) : some machines? | 
 | Uses | 
 | | plants | 
