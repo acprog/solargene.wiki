@@ -1,6 +1,6 @@
 | Name | Ice (Water Ice) |
 | :------------- | :------------- |
-| Class | [Resource](resource) |
+| Class | [Resource](resources) |
 | Density | 916 |
 | Basic Weight | 1 |
 | Basic price | 0.14 |
