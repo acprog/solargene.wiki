@@ -14,7 +14,7 @@ Production of resources
 | Facility  | Production | Energy Use | Workers | More info |
 | :------------- | :------------- | :-------------: | :-------------: | :------------- |
 | [Ice melter](waterMachine1) | [water](water): 140/h | 27 | 1 | |
-| [Water electrolysis](O2Machine) | [oxygen](oxygen): 400/h | 80 | 1 | |
+| [Water electrolysis](ElectrolysisMachine) | [oxygen](oxygen): 400/h | 80 | 1 | |
 | [Hydrogen combustion](waterMachine2) | [water](water): 1000/h | 80 | 1 | |
 
 ## Carbon cycle
