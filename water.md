@@ -1,9 +1,10 @@
 | Name | Water|
 | :------------- | :------------- |
-| Class | [Resource](resource) |
+| Class | [Resource](Resources) |
 | Density | 1000 |
 | Basic Weight | 1 |
 | Basic price: | 0.15 |
+| Storage | Liquid |
 | Produced on | |
 | | [Workshop](workshop) : [Ice melter](waterMachine1) from [Ice](ice)
 | Uses | plants, food, etc..
