@@ -1,4 +1,4 @@
-## Resource Table
+## Basic Resources
 | Resource  | Group | Basic desc |
 | :------------- | :------------- | :------------- |
 | [Hydrogen](hydrogen)  | minerals  | liquefied hydrogen |
@@ -16,6 +16,10 @@
 | [Rareearth](rareearth)  | minerals  | rare earth metals (rhodium...)|
 | [Noble metals](noble)  | minerals  | precious metals (gold, silver, platinum) |
 | [Transuranium](transuranium)  | minerals  | transuranium (uranium and beyond...) |
+
+## Workshop Resources
+| Resource  | Group | Basic desc |
+| :------------- | :------------- | :------------- |
 | [Steel](steel)  | products | steel |
 | [Polymer](polymer)  | products | polymer |
 | [Optics](optics)  | products | Optics |
