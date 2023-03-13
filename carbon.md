@@ -1,9 +1,10 @@
 | Name | Carbon |
 | :------------- | :------------- |
-| Class | [Resource](resource) |
+| Class | [Resource](resources) |
 | Density | 2220|
 | Basic Weight | 1 |
 | Basic price: | 2.8 |
+| Storage | Solid |
 | Produced on | mines |
 | | [Workshop](workshop) : from co2 see carbon machines 
 | Uses | 
