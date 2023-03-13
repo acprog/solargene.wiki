@@ -1,6 +1,6 @@
 | Name | Hydrogen  |
 | :------------- | :------------- |
-| Class | [Resource](resource) |
+| Class | [Resource](resources) |
 | Density | 70.99 |
 | Basic Weight | 1 |
 | Basic price: | 1.2 |
