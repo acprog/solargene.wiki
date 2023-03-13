@@ -1,9 +1,10 @@
 | Name | Iron|
 | :------------- | :------------- |
-| Class | [Resource](resource) |
+| Class | [Resource](resources) |
 | Density | 7800 |
 | Basic Weight | 1 |
 | Basic price: | 1.2 |
+| Storage | Solid |
 | Produced on | mines |
 | Uses | 
 | | Production: of [Steel](Steel) at the [workshop](workshop) | 
