@@ -9,4 +9,4 @@
 | Uses | plants, food, etc..
 | | Production:  | 
 | | [Workshop](workshop) : [Electronics](electronics) | 
-| | [Workshop](workshop) : [Electrolysis Machine](ElectrolysisMachine) => [Oxygen](oxygen) & [Hydrongen](hydrongen) | 
+| | [Workshop](workshop) : [Electrolysis Machine](ElectrolysisMachine) => [Oxygen](oxygen) & [Hydrogen](hydrogen) | 
