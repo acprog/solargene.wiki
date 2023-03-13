@@ -15,7 +15,7 @@
 * [Hospital](hospital)
 * [Laboratory](laboratory)
 * [Large apartment](largeapart)
-* [Ppower plant](powerplant)
+* [Power plant](powerplant)
 * [Robotics](robotics)
 * [Servers](servers)
 * [Storage](storage)
