@@ -1,6 +1,6 @@
 | Name | Optics casting machine |
 | :------------- | :------------- |
-| Class | [Machine](machine) |
+| Class | [Production](production) |
 | Room | [Workshop](workshop) |
 | Energy Use | 10 
 | Workers | 1
