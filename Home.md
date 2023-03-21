@@ -11,6 +11,7 @@ Welcome to the Solargene wiki!
 ## [Resources](resources)
 ## [Research](research)
 ## [The Solar System](locations)
+## [Starships](starship)
 # Development
 * Roadmap
 * Versions
