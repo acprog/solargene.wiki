@@ -1,3 +1,6 @@
-
-* cargo delivery contract: 
+# Help on contrancts
+## cargo delivery contract: 
 You need to build orbital stations near the Earth and the planet on which you have a colony. After that, you can forward the cargo first to the orbital station, and then to the orbital station around the Earth, and then sell the cargo to the faction with which you signed the contract
+## Tourist constracts
+Now tourists are arriving from the nearest spaceports or other space stations where they have been. For example, if you allow reception only on a Martian colony, then tourists will arrive only from Martian spaceports. If you allow tourists to be received at the Mars and Earth orbital stations, then tourists will arrive first at the Earth orbital station, and then fly to your Mars orbital station and then to the Martian Colony. All this will happen automatically, but it will take a lot of time. Therefore, to complete the task, it is best to take contracts for tourists from those nations that already have a spaceport near your colony.
+Also at 0.12 it will be possible to see all the shuttles that fly to each of the colonies, and you will be able to see who is carrying which tourists and how long they will arrive.
