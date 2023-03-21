@@ -7,6 +7,7 @@ Welcome to the Solargene wiki!
 ## [Build](Build)
 ## [Colony](colony)
 ## [Characters](characters)
+## [Factions](Factions) & [Contracts](Contracts)
 ## [Resources](resources)
 ## [Research](research)
 ## [The Solar System](locations)
