@@ -3,7 +3,7 @@ Simply enough: Recourses. Some places are rich in one thing and poor in another.
 Then, if thats (somehow) not enough, there's the cool factor!
 
 ## So, What Recourses are we talking?
-So, what kind of recourses are we talking? Well, a general rule of thumb (more in depth Down Bellow) is:
+So, what kind of recourses are we talking? Well, a general rule of thumb (more in depth [Down Bellow](https://github.com/acprog/solargene/wiki/locations#down-bellow)) is:
 
 * The Moon has only helium-3
 * Mars is mostly rich in iron and transuranic elements.
